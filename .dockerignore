@@ -1,0 +1,9 @@
+target
+**/target
+node_modules
+**/node_modules
+src/main/webapp/reactjs/node_modules
+src/main/webapp/reactjs/build
+.idea
+.git
+.DS_Store
